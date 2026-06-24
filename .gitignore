@@ -1,0 +1,48 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Environment — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Node / Frontend
+code/frontend/node_modules/
+code/frontend/dist/
+code/frontend/coverage/
+code/frontend/.vite/
+
+# Logs
+*.log
+logs/
+
+# Docker volumes / local overrides
+docker-compose.override.yml
+
+# Alembic — keep migrations, ignore local state
+code/backend/migrations/versions/*.pyc
